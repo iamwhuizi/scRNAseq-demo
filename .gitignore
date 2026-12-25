@@ -1,0 +1,22 @@
+# 原始测序数据
+data/raw/*
+!data/raw/.gitkeep
+
+# 大型 Seurat 对象
+results/objects/*
+!results/objects/.gitkeep
+
+# 大压缩包
+*.gz
+*.tar
+*.zip
+*.h5
+*.h5ad
+*.rds
+*.RData
+
+# 临时和系统文件
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
